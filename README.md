@@ -420,6 +420,7 @@ A GitHub conflict is when people make changes to the same area or line in a file
   - [Alimi Adeyemi](https://github.com/adeyemi149)
   - [Aljaz Lee](https://github.com/GlistenSTAR)
   - [Allen Ponce de Leon](https://github.com/aoponcedeleon)
+  - [Almunazza Ghazali](https://github.com/munazzaghazali7-hash)
   - [Alok Kumar Verma](https://github.com/alokVerma749)
   - [Alok Mahapatra](https://github.com/AlokMahapatra26)
   - [Alpadmin](https://github.com/hasthamalp)
